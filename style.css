@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 50px 0 30px 0;
+    text-align: center;
+    background-color: #6b6c6b;
+    font-size: 40px;
+}
+
+.button_1 {
+    display: flex;
+    margin: 30px 80px;
+    justify-content: center;
+    gap: 20px;
+}
+.button_1 > button {
+    padding: 15px 40px;
+    border-radius: 8px;
+    background-color: #148fd1;
+    border-style:none;
+    box-shadow: 0 0 10px 2px black;
+}
+.button_1 > button > p {
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: bold;
+}
